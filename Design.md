@@ -6,6 +6,8 @@ The main goal of this small vocabulary is for describing object-oriented compone
 
 The main requirement was that it should be able to describe JavaScript classes, parameters and instantiated objects. We designed the vocabulary in such a way that it can also be used for other object-oriented programming languages.
 
+For the naming of the concept, we made use of the terminology by [Fowler on his well-known article on dependency injection](https://martinfowler.com/articles/injection.html).
+
 Requirements:
 1. Describe modules (collections of classes)
 2. Describe classes
