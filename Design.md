@@ -27,4 +27,8 @@ Due to its requirement by Components.js, this vocabulary was created in conjunct
 3. Support for class inheritance (R3): `oo:AbstractClass`
 4. Support for parameters, with default values and requirements (R5, R6, R7): `oo:Parameter`, `oo:parameter`, `oo:defaultValue`, `oo:required`
 5. Support for object mapping (R8): `oo:constructorArguments` and the standalone [Object-Mapping ontology](https://github.com/LinkedSoftwareDependencies/vocabulary-object-mapping/wiki/Design)
-6. Support for instantiation and instance detection (R4): `oo:Instance`, 
+6. Support for instantiation and instance detection (R4): `oo:Instance`
+
+
+
+Practical example can be found at http://componentsjs.readthedocs.io/en/latest/configuration/components/general/
